@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS teams (
+    team_id UUID PRIMARY KEY,
+    team_name VARCHAR(100) UNIQUE NOT NULL
+);
